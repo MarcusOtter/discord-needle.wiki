@@ -6,6 +6,3 @@ To use the `/close` or `/title` commands, the user needs to fulfill one of the f
 
 Coming soon:
 - The user owns the thread (requires that the bot is given `Manage threads` permission)
-
-# Is the source code for https://needle.gg also on GitHub?
-Yes! See https://github.com/MarcusOtter/needle.gg
