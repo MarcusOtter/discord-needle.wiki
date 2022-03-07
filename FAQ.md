@@ -15,7 +15,7 @@ What you have to do to fix it:
 After that, Needle should correctly set the auto-archive duration of your auto-threads.
 
 # Who can use `/close` and `/title` commands?
-*Sidnote: pressing the red "Archive" button is the same as invoking the `/close` command*
+*Sidnote: pressing the green "Archive thread" button is the same as invoking the `/close` command*
 - Users that sent the message that got auto-threaded
 - Users with the `Manage threads` permission
 - Users with the `Administrator` permission
