@@ -1,1 +1,1 @@
-Didn't answer your question? [Join the Discord server](https://needle.gg/chat)!
+Didn't find what you were looking for? [Join the Discord server](https://needle.gg/chat)!
