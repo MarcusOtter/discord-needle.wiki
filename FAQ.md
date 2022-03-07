@@ -14,6 +14,12 @@ What you have to do to fix it:
 
 After that, Needle should correctly set the auto-archive duration of your auto-threads.
 
+# What variables are available to use in message configuration?
+- `\n` — new line
+- `$USER` — the user that invoked the action
+- `$CHANNEL` — the channel where the action was invoked
+- `$TIME_AGO` — when the action was invoked
+
 # Who can use `/close` and `/title` commands?
 *Sidnote: pressing the green "Archive thread" button is the same as invoking the `/close` command*
 - Users that sent the message that got auto-threaded
