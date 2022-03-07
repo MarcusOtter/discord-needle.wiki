@@ -3,7 +3,7 @@ Set the auto-archive duration on the parent channel in Discord's channel setting
 
 ![The auto-arhive duration field in Discord's channel settings](https://user-images.githubusercontent.com/35617441/156955288-ae2281b5-8b22-489a-b5c6-7c9d19082070.png)
 
-Not working? See [below](https://github.com/MarcusOtter/discord-needle/wiki/FAQ#why-is-my-auto-archive-duration-1-week-even-though-i-set-it-to-24-hours).
+Not working? See [below](https://github.com/MarcusOtter/discord-needle/wiki/FAQ#why-is-my-auto-archive-duration-1-week-even-though-it-is-set-to-24-hours).
 
 # Why is my auto-archive duration 1 week even though it is set to 24 hours?
 This is a Discord bug where the actual value of the auto-archive duration is not synced with what your client shows.
