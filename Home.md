@@ -1,4 +1,4 @@
-# Welcome 🪡 
+# Welcome 👋
 In the wiki you can find answers to the most common questions (see [FAQ](https://github.com/MarcusOtter/discord-needle/wiki/FAQ)).
 
 ## Links
