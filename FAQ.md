@@ -30,7 +30,11 @@ Coming soon:
 - Thread owners (requires that the bot is given `Manage threads` permission)
 
 
-
 # Who can use the `/configure` commands?
 - Users with the `Kick members` permission
 - Users with the `Administrator` permission
+
+# How does the NEW emoji work?
+By default, the "NEW" emoji (🆕) is prepended to a thread's title when it is created. This is an indicator that the thread has not received a reply from anyone yet. As soon as anyone that is not the author writes in the thread, Needle will automatically remove the emoji from the title.
+
+Emojis can be turned off by writing `/configure emojis enabled:False`.
