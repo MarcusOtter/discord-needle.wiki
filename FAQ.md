@@ -64,7 +64,8 @@ Only the user that the receives the error will be able to see it.
     - e.g. User tries to `/title` the thread three times in 10 minutes
 
 ## Success messages
-- **`SuccessThreadCreated`** — When a thread is created by Needle (unless overriden by `/auto-thread reply-message`)
+These messages are sent inside the threads they belong to, and are visible to everyone.
+- **`SuccessThreadCreated`** — When a thread is created by Needle (unless overriden by `/auto-thread reply-message`).
 - **`SuccessThreadArchived`** — When a thread is archived by Needle
     - e.g. User sends the `/close` command or presses the `/close` button and they had sufficient permissions
 
