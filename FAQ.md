@@ -47,9 +47,9 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 
 # What do the emojis mean in the commands?
 
-🔥 = popular
-🆕 = added with the latest release
-❗ = potentially dangerous, use if you understand the risks
+- 🔥 = popular
+- 🆕 = added with the latest release
+- ❗ = potentially dangerous, use if you understand the risks
 
 # How are the different `/setting`s used?
 
