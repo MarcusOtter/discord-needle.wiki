@@ -66,17 +66,10 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 ## Success messages
 - **`SuccessThreadCreated`** — When a thread is created by Needle (unless overriden by `/auto-thread reply-message`)
 - **`SuccessThreadArchived`** — When a thread is archived by Needle
-    - e.g. A user uses the `/close` command or presses the `/close` button
+    - e.g. User sends the `/close` command or presses the `/close` button and they had sufficient permissions
 
 ## Emojis
-The emojis are used with the 
-- **`$THREAD_AUTHOR_TAG`** — The thread author's Discord tag (`LeMorrow#5490`)
-- **`$TIME_AGO`** — An always up to date timestamp for how long ago the action was performed (`3 minutes ago`)
-- **`$USER_MENTION`** — The user mention (`@user`)
-- **`$USER_NICKNAME`** — The user's nickname, or username as fallback (`Marcus (LeMorrow)`)
-- **`$USER_NAME`** — The user's username (`LeMorrow`)
-- **`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)
-
-## Emojis
-
-
+The emojis are used with the status reaction feature, which can be enabled with `/auto-thread status-reactions`. It is disabled by default.
+- **`EmojiUnanswered`** — The emoji used when a thread has not received a message by anyone other than the bot and the thread author. This is applied when every new thread is started.
+- **`EmojiArchived`** — The emoji used when a thread has been archived with the `/close` command or button.
+- **`EmojiLocked`** — The emoji used when a thread is locked.
