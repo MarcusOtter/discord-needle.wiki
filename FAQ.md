@@ -31,7 +31,7 @@ Example values are in parentheses.
 - **`$USER_NAME`** — The user's username (`LeMorrow`)
 - **`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)
 
-# Who can use Needle commands?
+# Who can use Needle's commands?
 
 Needle's permission restrictions are only the defaults. You can configure it by changing the [slash command permissions](https://discord.com/blog/slash-commands-permissions-discord-apps-bots) in your Discord server settings for any given command. Commands that have a button alternative (`/close` and `/title`) are also affected by the permission overrides. If you have the `Administrator` permission you can invoke all commands.
 
@@ -44,6 +44,12 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 
 ## `/help`, `/info`
 - Everyone (the output of these commands are only visible to the user that sent the command)
+
+# What do the emojis mean in the commands?
+
+🔥 = popular
+🆕 = added with the latest release
+❗ = potentially dangerous, use if you understand the risks
 
 # How are the different `/setting`s used?
 
