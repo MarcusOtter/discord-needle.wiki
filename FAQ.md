@@ -49,7 +49,7 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 # How are the different `/setting`s used?
 
 ## Error messages
-> **Note**: Only the user that the error happens for will be able to see the message.
+Only the user that the receives the error will be able to see it.
 - **`ErrorUnknown`** — When an unexpected error (bug) occurs in Needle
 - **`ErrorOnlyInThread`** — When a user tries to use a thread-only command outside a thread
     - e.g. User tries to do `/close` outside a thread
