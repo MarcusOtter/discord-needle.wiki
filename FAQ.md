@@ -48,20 +48,28 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 
 # How are the different `/setting`s used?
 
-## Messages
+## Error messages
+> **Note**: Only the user that the error happens for will be able to see the message.
 - **`ErrorUnknown`** — When an unexpected error (bug) occurs in Needle
-- **`ErrorOnlyInThread`** — When the user tries to use a thread-only command outside a thread
+- **`ErrorOnlyInThread`** — When a user tries to use a thread-only command outside a thread
     - e.g. User tries to do `/close` outside a thread
-- **`ErrorNoEffect`** — When the user uses a command in a way that will have no effect
+- **`ErrorNoEffect`** — When a user uses a command in a way that will have no effect
     - e.g. User tries to `/factory-reset` but the bot is already on factory settings
     - e.g. User tries to change the reply message to its current value
-- **`ErrorInsufficientUserPerms`** — When the user tries to do something they don't have permission to do
+- **`ErrorInsufficientUserPerms`** — When a user tries to do something they don't have permission to do
     - e.g. User tries to `/close` someone else's thread without sufficient permission
-- **`ErrorInsufficientBotPerms`** — When the bot doesn't have permissions to do something it is being told to do
+- **`ErrorInsufficientBotPerms`** — When the bot doesn't have permissions to do what it is being told to do
     - e.g. Bot tries to `/close` a thread it didn't create, and is also missing the `Manage Threads` permission
-- **`$THREAD_AUTHOR_MENTION`** — The thread author mention (`@user`)
-- **`$THREAD_AUTHOR_NICKNAME`** — The thread author's nickname, or username as fallback (`Marcus (LeMorrow)`)
-- **`$THREAD_AUTHOR_NAME`** — The thread author's username (`LeMorrow`)
+- **`ErrorMaxThreadRenames`** — When the bot hits the thread rename limit for a thread (2 renames per 10 minutes)
+    - e.g. User tries to `/title` the thread three times in 10 minutes
+
+## Success messages
+- **`SuccessThreadCreated`** — When a thread is created by Needle (unless overriden by `/auto-thread reply-message`)
+- **`SuccessThreadArchived`** — When a thread is archived by Needle
+    - e.g. A user uses the `/close` command or presses the `/close` button
+
+## Emojis
+The emojis are used with the 
 - **`$THREAD_AUTHOR_TAG`** — The thread author's Discord tag (`LeMorrow#5490`)
 - **`$TIME_AGO`** — An always up to date timestamp for how long ago the action was performed (`3 minutes ago`)
 - **`$USER_MENTION`** — The user mention (`@user`)
