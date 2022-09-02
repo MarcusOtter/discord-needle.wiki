@@ -1,40 +1,51 @@
-# How do I change the auto-archive duration for auto-threads?
-Set the auto-archive duration on the parent channel in Discord's channel settings:
+# How do I change the auto-hide duration for auto-threads?
+Set the auto-hide duration on the **parent channel** in Discord's channel settings:
 
-![The auto-arhive duration field in Discord's channel settings](https://user-images.githubusercontent.com/35617441/156955288-ae2281b5-8b22-489a-b5c6-7c9d19082070.png)
+![The auto-hide duration field in Discord's channel settings](https://user-images.githubusercontent.com/35617441/188142018-6a9ee987-6dae-4dad-8921-5150baa425d6.png)
 
-Not working? See [below](https://github.com/MarcusOtter/discord-needle/wiki/FAQ#why-is-my-auto-archive-duration-1-week-even-though-it-is-set-to-24-hours).
+# How do message variables work?
 
-# Why is my auto-archive duration 1 week even though it is set to 24 hours?
-This is a Discord bug where the actual value of the auto-archive duration is not synced with what your client shows.
+Message variables are special keywords that will be replaced by Needle with a value of your choosing (see [available message variables](#what-message-variables-are-available) below). You can use message variables in every configurable Needle text, for example
+- In a custom title
+- In the reply message
+- In the buttons text
+- ... and so on
 
-What you have to do to fix it:
-- Set the auto-archive duration to `1 hour`.
-- Set the auto-archive duration back to the value you want (`24 hours` for example).
+The variable will be replaced with information that is relative to who, where, and when an action was performed. For example, if you close a thread, the `$USER_TAG` variable will be a reference to the user that closed the thread, and the `$CHANNEL_NAME` will be a reference to the channel that the command was sent in (the thread).
 
-After that, Needle should correctly set the auto-archive duration of your auto-threads.
+# What message variables are available?
+Example values are in parentheses.
 
-# What variables are available to use in message configuration?
-- `\n` — new line
-- `$USER` — the user that invoked the action
-- `$CHANNEL` — the channel where the action was invoked
-- `$TIME_AGO` — when the action was invoked
+- **`$CHANNEL_MENTION`** — The channel mention (`#channel-name`)
+- **`$CHANNEL_NAME`** — The channel name (`channel-name`)
+- **`$DATE_UTC`** — The current date in the UTC time zone (`2022-08-31`)
+- **`$THREAD_MENTION`** — The thread mention (`#thread-name`)
+- **`$THREAD_NAME`** — The thread name (`thread-name`)
+- **`$THREAD_AUTHOR_MENTION`** — The thread author mention (`@user`)
+- **`$THREAD_AUTHOR_NICKNAME`** — The thread author's nickname, or username as fallback (`Marcus (LeMorrow)`)
+- **`$THREAD_AUTHOR_NAME`** — The thread author's username (`LeMorrow`)
+- **`$THREAD_AUTHOR_TAG`** — The thread author's Discord tag (`LeMorrow#5490`)
+- **`$TIME_AGO`** — An always up to date timestamp for how long ago the action was performed (`3 minutes ago`)
+- **`$USER_MENTION`** — The user mention (`@user`)
+- **`$USER_NICKNAME`** — The user's nickname, or username as fallback (`Marcus (LeMorrow)`)
+- **`$USER_NAME`** — The user's username (`LeMorrow`)
+- **`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)
 
-# Who can use `/close` and `/title` commands?
-*Sidnote: pressing the green "Archive thread" button is the same as invoking the `/close` command*
-- Users that sent the message that got auto-threaded
+# Who can use Needle commands?
+
+Needle's permission restrictions are only the defaults. You can configure it by changing the [slash command permissions](https://discord.com/blog/slash-commands-permissions-discord-apps-bots) in your Discord server settings for any given command. Commands that have a button alternative (`/close` and `/title`) are also affected by the permission overrides. If you have the `Administrator` permission you can invoke all commands.
+
+## `/close`, `/title`
+- Users that sent the message that got auto-threaded ("thread authors")
+- Users with the `Manage threads` permission
+
+## `/auto-thread`, `/factory-reset`, `/setting`
 - Users with the `Manage threads` permission
 - Users with the `Administrator` permission
 
-Coming soon:
-- Thread owners (requires that the bot is given `Manage threads` permission)
+## `/help`, `/info`
+- Everyone (these commands have invisible output)
+
+# How are the different settings used?
 
 
-# Who can use the `/configure` commands?
-- Users with the `Kick members` permission
-- Users with the `Administrator` permission
-
-# How does the NEW emoji work?
-By default, the "NEW" emoji (🆕) is prepended to a thread's title when it is created. This is an indicator that the thread has not received a reply from anyone yet. As soon as anyone that is not the author writes in the thread, Needle will automatically remove the emoji from the title.
-
-Emojis can be turned off by writing `/configure emojis enabled:False`.
