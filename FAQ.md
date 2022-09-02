@@ -41,7 +41,6 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 
 ## `/auto-thread`, `/factory-reset`, `/setting`
 - Users with the `Manage threads` permission
-- Users with the `Administrator` permission
 
 ## `/help`, `/info`
 - Everyone (the output of these commands are only visible to the user that sent the command)
