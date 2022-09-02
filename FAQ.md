@@ -44,7 +44,7 @@ Needle's permission restrictions are only the defaults. You can configure it by 
 - Users with the `Administrator` permission
 
 ## `/help`, `/info`
-- Everyone (these commands have invisible output)
+- Everyone (the output of these commands are only visible to the user that sent the command)
 
 # How are the different `/setting`s used?
 
