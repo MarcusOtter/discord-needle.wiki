@@ -11,10 +11,10 @@ Message variables are special keywords that will be replaced by Needle with a va
 - In the buttons text
 - ... and so on
 
-The variable will be replaced with information that is relative to who, where, and when an action was performed. For example, if you close a thread, the `$USER_TAG` variable will be a reference to the user that closed the thread, and the `$CHANNEL_NAME` will be a reference to the channel that the command was sent in (the thread).
+The variable will be replaced with information that is relative to who, where, and when an action was performed. For example, if you close a thread, the `$USER_NAME` variable will be a reference to the user that closed the thread, and the `$CHANNEL_NAME` will be a reference to the channel that the command was sent in (the thread).
 
 # What message variables are available?
-Example values are in parentheses.
+Example values are in parentheses. Please note that discriminators are going away which means we will be removing the TAG variables in a future update.
 
 - **`$CHANNEL_MENTION`** — The channel mention (`#channel-name`)
 - **`$CHANNEL_NAME`** — The channel name (`channel-name`)
@@ -24,12 +24,12 @@ Example values are in parentheses.
 - **`$THREAD_AUTHOR_MENTION`** — The thread author mention (`@user`)
 - **`$THREAD_AUTHOR_NICKNAME`** — The thread author's nickname, or username as fallback (`Marcus (LeMorrow)`)
 - **`$THREAD_AUTHOR_NAME`** — The thread author's username (`LeMorrow`)
-- **`$THREAD_AUTHOR_TAG`** — The thread author's Discord tag (`LeMorrow#5490`)
+- ~~**`$THREAD_AUTHOR_TAG`** — The thread author's Discord tag (`LeMorrow#5490`)~~ (deprecated)
 - **`$TIME_AGO`** — An always up to date timestamp for how long ago the action was performed (`3 minutes ago`)
 - **`$USER_MENTION`** — The user mention (`@user`)
 - **`$USER_NICKNAME`** — The user's nickname, or username as fallback (`Marcus (LeMorrow)`)
 - **`$USER_NAME`** — The user's username (`LeMorrow`)
-- **`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)
+- ~~**`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)~~ (deprecated)
 
 # Who can use Needle's commands?
 
