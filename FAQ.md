@@ -1,3 +1,13 @@
+# What permissions does Needle require?
+ALL of the following permissions are needed:
+- View channels
+- Send messages
+- Send messages in threads
+- Create public threads
+- Read message history
+
+Make sure to check channel overrides as well.
+
 # How do I change the auto-hide duration for auto-threads?
 Set the auto-hide duration on the **parent channel** in Discord's channel settings:
 
