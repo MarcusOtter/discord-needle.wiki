@@ -1,12 +1,19 @@
 # What permissions does Needle require?
-ALL of the following permissions are needed:
+**REQUIRED** permissions:
 - View channels
 - Send messages
 - Send messages in threads
 - Create public threads
 - Read message history
 
-Make sure to check channel overrides as well.
+Please make sure to check channel overrides as well!
+
+**OPTIONAL** permissions:
+- Manage Threads — This will make Needle pin the automated reply-message in the thread when created. People with Manage Threads will also be able to run `/close` and `/title` in threads that aren't created by Needle.
+
+**DO NOT GIVE**:
+- Admin — This is **NOT** needed and just increases the risk for no reason, for example if Needle gets hacked. This goes for every bot in your server.
+
 
 # How do I change the auto-hide duration for auto-threads?
 Set the auto-hide duration on the **parent channel** in Discord's channel settings:
