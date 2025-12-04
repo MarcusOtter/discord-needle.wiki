@@ -9,7 +9,8 @@
 Please make sure to check channel overrides as well!
 
 **OPTIONAL** permissions:
-- Manage Threads — This will make Needle pin the automated reply-message in the thread when created. People with Manage Threads will also be able to run `/close` and `/title` in threads that aren't created by Needle.
+- Manage Threads — Other users with Manage Threads will be able to run `/close` and `/title` in threads that aren't created by Needle.
+- Pin Messages — This will make Needle pin the automated reply-message in the thread when created. 
 
 **DO NOT GIVE**:
 - Admin — This is **NOT** needed and just increases the risk for no reason, for example if Needle gets hacked. This goes for every bot in your server.
