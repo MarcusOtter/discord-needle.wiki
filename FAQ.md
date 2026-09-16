@@ -31,6 +31,8 @@ Message variables are special keywords that will be replaced by Needle with a va
 
 The variable will be replaced with information that is relative to who, where, and when an action was performed. For example, if you close a thread, the `$USER_NAME` variable will be a reference to the user that closed the thread, and the `$CHANNEL_NAME` will be a reference to the channel that the command was sent in (the thread).
 
+The message variables must be written exactly as below, including uppercase, dollar sign, and underscores.
+
 # What message variables are available?
 Example values are in parentheses. Please note that discriminators are going away which means we will be removing the TAG variables in a future update.
 
