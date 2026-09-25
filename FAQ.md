@@ -21,7 +21,7 @@ Set the auto-hide duration on the **parent channel** in Discord's channel settin
 
 ![The auto-hide duration field in Discord's channel settings](https://user-images.githubusercontent.com/35617441/188142018-6a9ee987-6dae-4dad-8921-5150baa425d6.png)
 
-# How do message variables work?
+# Message variables
 
 Message variables are special keywords that will be replaced by Needle with a value of your choosing (see [available message variables](#what-message-variables-are-available) below). You can use message variables in every configurable Needle text, for example
 - In a custom title
@@ -33,7 +33,7 @@ The variable will be replaced with information that is relative to who, where, a
 
 The message variables must be written exactly as below, including uppercase, dollar sign, and underscores.
 
-# What message variables are available?
+## What message variables are available?
 Example values are in parentheses. Please note that discriminators are going away which means we will be removing the TAG variables in a future update.
 
 - **`$CHANNEL_MENTION`** — The channel mention (`#channel-name`)
@@ -50,6 +50,34 @@ Example values are in parentheses. Please note that discriminators are going awa
 - **`$USER_NICKNAME`** — The user's nickname, or username as fallback (`Marcus (LeMorrow)`)
 - **`$USER_NAME`** — The user's username (`LeMorrow`)
 - ~~**`$USER_TAG`** — The user's Discord tag ( `LeMorrow#5490`)~~ (deprecated)
+
+## How do I mention custom things?
+
+To mention other things, you need to get the ID of the thing you want to mention. The easiest way to get this is to enable Developer Mode in Discord's settings, right click the thing (user, channel, emoji, etc) and select "Copy ID".
+
+<img width="215" height="135" alt="image" src="https://github.com/user-attachments/assets/237bcae7-b653-4b41-8624-ea84aad495af" />
+
+Another way to get the ID without developer mode is to write a message with the thing you want to mention and then add a backslash in front of it, and press send. Discord will show you the raw format, e.g: `\#questions🙋` = `<#888968915085054012>`
+
+### User
+`<@USER_ID>` where you replace `USER_ID` with the ID of the user you want to mention.
+
+![<@199969241531678720> = @LeMorrow](https://github.com/user-attachments/assets/8fa88376-12ed-4b91-b9f8-1f934477f4eb)
+
+### Role
+`<@&ROLE_ID>` where you replace `ROLE_ID` with the ID of the role that you want to mention.
+
+![<@&888952219506991124> = @maintainer](https://github.com/user-attachments/assets/6206583d-333c-417d-8642-4115510aa46f)
+
+### Channels
+`<#CHANNEL_ID>` where you replace `CHANNEL_ID` with the ID of the channel/thread/forum post that you want to mention.
+
+![<#888968915085054012> = #questions](https://github.com/user-attachments/assets/5a8813af-3838-4151-9b8a-738f306d5e3f)
+
+### Emojis
+`<:EMOJI_NAME:EMOJI_ID>` where you replace `EMOJI_NAME` with the name of the emoji and `EMOJI_ID` with the id of the emoji that you want to use.
+
+![<:needle_v3:1014730323717795920> = (needle logo)](https://github.com/user-attachments/assets/390c8248-8a17-495b-9a8e-e6d58d7657e6)
 
 # Who can use Needle's commands?
 
